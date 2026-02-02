@@ -1,8 +1,7 @@
 import images from "../images";
 
 const WISH_API_LINK = ""; // use mock api
-const cdnLink =
-  "https://res.cloudinary.com/do6sozxbo/image/upload/f_auto,q_auto/v1/wedding5";
+const cdnLink = ""; // Cloudinary images removed
 
 // common
 
@@ -71,8 +70,7 @@ const daysInMonth = [
 
 // invitation intro (first section)
 const introSection = {
-  mainImage:
-    "https://res.cloudinary.com/do6sozxbo/image/upload/f_auto,q_auto/v1/wedding5/e3",
+  mainImage: "",
   brideFirstLetter: "T",
   groomFirstLetter: "H",
 };
@@ -128,18 +126,17 @@ const guestbookSection = {
 // gift section
 
 const giftSection = {
-  image:
-    "https://res.cloudinary.com/do6sozxbo/image/upload/v1730383598/wedding5/am3.jpg",
+  image: "",
   brideBank: {
     name: "Trần Thị Thuý",
     bankName: "Vietinbank ",
-    qr: images.qr2.default.src,
+    qr: "", // TODO: Add QR code image path
     bankNumber: "107880386791",
   },
   groomBank: {
     name: "Lang Mạnh Hùng",
     bankName: "MB BANK",
-    qr: images.qr.default.src,
+    qr: "", // TODO: Add QR code image path
     bankNumber: "9999999996654",
   },
 };
@@ -303,25 +300,21 @@ const albums = [...albumA, ...albumB, ...albumC]; // for preview
 const metaData = {
   main: {
     title: "Báo Hỉ Hùng - Thúy | Kính Mời",
-    graphImage:
-      "https://res.cloudinary.com/do6sozxbo/image/upload/v1730558395/wedding5/land.jpg",
+    graphImage: "",
   },
 
   wish: {
     title: "Tất cả lời chúc dành cho Hùng - Thúy",
-    graphImage:
-      "https://res.cloudinary.com/do6sozxbo/image/upload/v1730558395/wedding5/am11.jpg",
+    graphImage: "",
   },
 
   invitation: {
     title: "Báo Hỉ | Form Nhập Tên",
-    graphImage:
-      "https://res.cloudinary.com/do6sozxbo/image/upload/v1730394150/wedding5_1/a3.jpg",
+    graphImage: "",
   },
   album: {
     title: "Album của Hùng - Thúy`",
-    graphImage:
-      "https://res.cloudinary.com/do6sozxbo/image/upload/v1730558395/wedding5/final3.jpg",
+    graphImage: "",
   },
 };
 
